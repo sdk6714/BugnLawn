@@ -139,6 +139,16 @@ $('#zip-lookup')?.addEventListener('submit', event => {
   const {city, covered, message} = checkZip(digits);
   resultBox.hidden = false;
   $('#zip-feedback').textContent = message;
+  const guideLink = $('#zip-guide');
+  const localGuide = all('.city-list a[data-city]').find(a=>a.dataset.city===city);
+  guideLink.hidden = !covered || !localGuide;
+  if (covered && localGuide) {
+    guideLink.href=localGuide.href;
+    guideLink.textContent=city+' service guide';
+  } else {
+    guideLink.removeAttribute('href');
+    guideLink.textContent='';
+  }
   const zipBook = $('#zip-book');
   zipBook.hidden = !covered;
   zipBook.dataset.city = city;
@@ -439,3 +449,14 @@ function followSavedQuoteLink() {
 }
 window.addEventListener("hashchange", followSavedQuoteLink);
 followSavedQuoteLink();
+
+// Keep local exports navigable when a folder URL would open in a file manager.
+if (location.protocol === 'file:') {
+  for (const a of document.links) {
+    const u=new URL(a.href);
+    if (u.protocol==='file:' && u.pathname.endsWith('/')) {
+      u.pathname += 'index.html';
+      a.href=u.href;
+    }
+  }
+}

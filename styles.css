@@ -726,3 +726,21 @@ nav { gap: clamp(1.1rem, 1.9vw, 2rem) }
   .inner-page .section { padding-block: 3.2rem }
   .inner-page .crumbs + .areas { padding-top: 1.9rem }
 }
+
+.customer-links { display: flex; gap: .65rem 1.35rem; flex-wrap: wrap; margin-inline-start: auto }
+.customer-links a, .visit-more a { font-weight: 650; text-decoration: underline; text-underline-offset: .2em }
+.customer-links a { color: var(--green) }
+.customer-links a:hover { color: var(--forest) }
+.visit-more { margin-top: 1rem; max-width: 52ch }
+.city-list a { color: var(--ink) }
+.city-list a:hover { color: var(--green) }
+@media (max-width: 960px) {
+  .customer-links { flex-basis: 100%; margin: .5rem 0 0 }
+}
+@media (max-width: 520px) {
+  .customer-links { font-size: .94rem; gap: .65rem 1rem }
+  .city-list a { overflow-wrap: normal; line-height: 1.25 }
+}
+
+.zip-result { flex-wrap: wrap }
+#zip-guide:not([hidden]) { display: inline-block; margin-right: .65rem }
