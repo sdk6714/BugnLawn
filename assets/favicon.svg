@@ -1,5 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#ffffff"/>
-  <path d="M8 14h22c8 0 13 4 13 11 0 4-2 7-6 9 5 2 8 6 8 12 0 8-6 13-16 13H8V14z" fill="#c80000"/>
-  <path d="M36 14h12v35h12v10H36V14z" fill="#00651f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BNL">
+  <title>Bug N Lawn</title>
+  <defs>
+    <linearGradient id="shift" x1="25" y1="23" x2="45" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bb0604"/>
+      <stop offset=".25" stop-color="#b90000"/>
+      <stop offset=".58" stop-color="#714300"/>
+      <stop offset=".84" stop-color="#126110"/>
+      <stop offset="1" stop-color="#045a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="11" fill="#fff"/>
+  <path fill="#b80000" fill-rule="evenodd" d="M1 12h10q9 0 9 10 0 7-4.5 9 5.5 2 5.5 10 0 11-10 11H1zm7 7v9h2q3.5 0 3.5-4.5T10 19zm0 16v10h2.5q4 0 4-5t-4-5z"/>
+  <path fill="url(#shift)" d="M24 52V12h6.5L38 34V12h6.5v40H38l-7.5-21v21z"/>
+  <path fill="#065812" d="M48 12h7.5v32H63v8H48z"/>
 </svg>
