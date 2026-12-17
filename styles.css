@@ -744,3 +744,40 @@ nav { gap: clamp(1.1rem, 1.9vw, 2rem) }
 
 .zip-result { flex-wrap: wrap }
 #zip-guide:not([hidden]) { display: inline-block; margin-right: .65rem }
+/* Local resources and homeowner guides */
+.reading-prompt { margin-top:1.65rem; font-size:1.025rem; order:3 }
+.reading-prompt a,.regional-help a,.source a,.reading-back {color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.read-strip { padding-block:clamp(2.2rem,4vw,4rem) }
+.read-feature { display:grid;grid-template-columns:6.4rem 1fr auto;align-items:center;gap:clamp(1rem,2.5vw,2.6rem);padding:1.25rem clamp(1rem,3.5vw,3rem);border:1px solid var(--line);border-radius:1.5rem;background:white }
+.read-feature img {width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.read-feature small {display:block;font-weight:760;color:var(--green);font-size:.89rem;line-height:1.35;margin-bottom:.45rem}
+.read-feature strong {display:block;font-size:clamp(1.26rem,2.25vw,1.96rem);line-height:1.13;letter-spacing:-.035em;text-wrap:pretty}
+.read-action {color:var(--green);font-weight:750;text-decoration:underline;text-underline-offset:.24em;font-size:1rem}
+.read-feature:hover,.read-tile:hover {background:var(--pale);border-color:#87ad8d}
+.regional-help {display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;padding-top:2rem}
+.regional-help p {margin-top:.35rem;font-size:1rem;line-height:1.8}
+.reading-grid {display:grid;gap:clamp(1rem,2vw,2rem);grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2rem}
+.read-tile {display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:1.35rem;background:white}
+.read-tile img {aspect-ratio:1.75;object-fit:cover;width:100%;height:auto}
+.read-tile div {display:flex;flex-direction:column;flex:1;align-items:flex-start;padding:clamp(1.2rem,2.1vw,1.95rem)}
+.read-tile h3 {font-size:clamp(1.34rem,2vw,1.79rem);letter-spacing:-.035em;line-height:1.14;text-wrap:pretty}
+.read-tile p {font-size:1rem;margin:.9rem 0 1.3rem}
+.read-tile .read-action {margin-top:auto}
+.reading-body {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(18rem,1fr);gap:clamp(2rem,7vw,7.6rem);align-items:start}
+.reading-body section+section {margin-top:2.15rem}
+.reading-body h2 {font-size:clamp(1.7rem,2.7vw,2.38rem);line-height:1.13;letter-spacing:-.04em}
+.reading-body section p {font-size:clamp(1.07rem,1.37vw,1.22rem);margin-top:.86rem;line-height:1.72;max-width:65ch}
+.reading-body .source {font-size:1rem;margin-top:2.2rem;padding-top:1.35rem;border-top:1px solid var(--line)}
+.reading-body aside {padding:clamp(1.5rem,3.2vw,3rem);border-radius:1.45rem;background:var(--pale)}
+.reading-body .example-note {margin:1.6rem 0 .4rem;font-size:1rem;color:var(--green);font-weight:750}
+.reading-body .btn {display:flex;white-space:normal;margin:1.6rem 0 1.25rem;text-align:center;line-height:1.28;padding:1rem;font-size:1rem}
+.reading-back {display:block;text-align:center}
+.guide-places {background:var(--pale)}
+.guide-places h2 {font-size:clamp(2rem,3.6vw,3.45rem)}
+.guide-places h2+p {margin-top:1rem}
+.guide-links {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 1.8rem;margin-top:2rem}
+.guide-links a {padding:.96rem 0;font-weight:700;border-top:1px solid #cddccc;color:var(--green);line-height:1.25}
+.guide-links a:hover {text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:960px){.reading-grid {grid-template-columns:repeat(2,minmax(0,1fr))}.guide-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.reading-body,.regional-help {grid-template-columns:1fr}.guide-links {grid-template-columns:1fr 1fr;gap:0 .8rem}.read-feature {grid-template-columns:4.5rem 1fr;gap:.8rem 1rem}.read-feature img {grid-row:1 / 3}.read-feature .read-action {grid-column:2}.read-feature small{font-size:.875rem}.reading-prompt{text-align:center}.regional-help p{line-height:1.7}}
+@media(max-width:560px){.reading-grid{grid-template-columns:1fr}.read-feature{grid-template-columns:3.4rem minmax(0,1fr);gap:.7rem}.read-feature strong{font-size:1.2rem}.reading-body aside{padding:1.4rem}.guide-links a{font-size:.978rem;overflow-wrap:anywhere}.reading-body section p{line-height:1.62}.customer-links{margin-inline-start:0}.read-tile img{aspect-ratio:2}}
